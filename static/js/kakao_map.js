@@ -1,6 +1,7 @@
 (function() {
     var KAKAO_APP_KEY = '94c02ec07b1cda173a17f81473666baf';
 
+
     function renderMaps() {
         var mapElements = document.querySelectorAll('[data-kakao-address]');
         if (mapElements.length === 0) return;
